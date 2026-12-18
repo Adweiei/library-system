@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4fc3f7"/>
+      <stop offset="0.62" stop-color="#b3e5fc"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e88e5"/>
+      <stop offset="1" stop-color="#0d47a1"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#sky)"/>
+  <!-- sun -->
+  <circle cx="316" cy="96" r="54" fill="#ffe082"/>
+  <circle cx="316" cy="96" r="76" fill="#ffe082" opacity="0.35"/>
+  <!-- clouds -->
+  <g fill="#ffffff" opacity="0.9">
+    <ellipse cx="84" cy="104" rx="46" ry="18"/>
+    <ellipse cx="118" cy="92" rx="32" ry="16"/>
+    <ellipse cx="250" cy="176" rx="40" ry="14"/>
+    <ellipse cx="280" cy="166" rx="26" ry="12"/>
+  </g>
+  <!-- sea -->
+  <path d="M0 328 Q60 306 120 328 T240 328 T360 328 T420 328 L400 600 L0 600 Z" fill="url(#sea)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="4" opacity="0.55" stroke-linecap="round">
+    <path d="M20 366 Q56 352 92 366 T164 366"/>
+    <path d="M236 348 Q272 334 308 348 T380 348"/>
+    <path d="M60 420 Q100 402 140 420 T220 420"/>
+    <path d="M250 414 Q288 398 326 414 T398 414"/>
+  </g>
+  <!-- ship -->
+  <g transform="translate(196 322)">
+    <rect x="-6" y="-168" width="10" height="140" fill="#5d4037"/>
+    <path d="M4 -164 L110 -120 L4 -84 Z" fill="#ffffff"/>
+    <path d="M-16 -64 Q0 -44 24 -64 L18 8 L-10 8 Z" fill="#8d6e63"/>
+    <circle cx="-2" cy="-34" r="11" fill="#fff3d6"/>
+    <circle cx="-6" cy="-36" r="2.4" fill="#2b1d12"/>
+    <circle cx="2" cy="-36" r="2.4" fill="#2b1d12"/>
+    <path d="M-6 -28 Q0 -25 4 -28" stroke="#2b1d12" stroke-width="2" fill="none"/>
+    <path d="M-76 8 Q0 50 76 8 L62 -18 L-62 -18 Z" fill="#a1662f"/>
+    <path d="M-62 -10 Q0 22 62 -10" fill="none" stroke="#6d4218" stroke-width="5"/>
+    <!-- skull flag -->
+    <g transform="translate(9 -150)">
+      <circle r="10" fill="#fff"/>
+      <circle cx="-3.5" cy="-2" r="2.2" fill="#2b1d12"/>
+      <circle cx="3.5" cy="-2" r="2.2" fill="#2b1d12"/>
+      <rect x="-3" y="4" width="6" height="5" rx="2" fill="#fff"/>
+    </g>
+  </g>
+  <!-- straw hat on barrel -->
+  <g transform="translate(78 400)">
+    <ellipse cx="0" cy="14" rx="40" ry="14" fill="#d7a94b"/>
+    <path d="M-20 14 Q-18 -18 0 -20 Q18 -18 20 14 Z" fill="#f0c75e"/>
+    <path d="M-19 2 Q0 12 19 2 L19 8 Q0 18 -19 8 Z" fill="#c0392b"/>
+  </g>
+  <!-- title -->
+  <rect x="24" y="478" width="352" height="98" rx="14" fill="#0a2a5e" opacity="0.82"/>
+  <text x="200" y="526" text-anchor="middle" font-family="'Sarabun','Tahoma',sans-serif" font-size="36" font-weight="700" fill="#ffd166">วันพีซ เล่ม 1</text>
+  <text x="200" y="556" text-anchor="middle" font-family="'Sarabun','Tahoma',sans-serif" font-size="14" fill="#e3f2fd">เออิจิโร่ โอดะ</text>
+</svg>

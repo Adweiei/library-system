@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe1a3"/>
+      <stop offset="0.55" stop-color="#f9ae4b"/>
+      <stop offset="1" stop-color="#c8611c"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5a8f3a"/>
+      <stop offset="1" stop-color="#2f5a22"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#bg)"/>
+  <circle cx="312" cy="96" r="58" fill="#fff3c4" opacity="0.85"/>
+  <circle cx="312" cy="96" r="88" fill="#fff3c4" opacity="0.25"/>
+  <path d="M0 430 Q110 395 210 425 T400 420 L400 600 L0 600 Z" fill="url(#ground)"/>
+  <path d="M0 476 Q130 445 260 470 T400 462 L400 600 L0 600 Z" fill="#24471b" opacity="0.55"/>
+  <!-- trunk and branches -->
+  <path d="M188 430 L196 300 L214 300 L222 430 Z" fill="#7a4a21"/>
+  <path d="M204 340 L150 282 M206 326 L262 268 M204 300 L168 240" stroke="#7a4a21" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <!-- foliage -->
+  <circle cx="150" cy="196" r="62" fill="#3e8d3a"/>
+  <circle cx="250" cy="186" r="66" fill="#4b9d44"/>
+  <circle cx="200" cy="142" r="70" fill="#57ad4c"/>
+  <circle cx="200" cy="230" r="56" fill="#3f8f3b"/>
+  <!-- oranges -->
+  <g fill="#ff8a1f" stroke="#e06a0a" stroke-width="3">
+    <circle cx="136" cy="186" r="14"/><circle cx="176" cy="122" r="14"/>
+    <circle cx="232" cy="136" r="14"/><circle cx="282" cy="196" r="14"/>
+    <circle cx="204" cy="222" r="14"/><circle cx="156" cy="250" r="14"/>
+  </g>
+  <!-- boy sitting -->
+  <circle cx="290" cy="432" r="15" fill="#f3c08a"/>
+  <path d="M268 486 Q290 448 316 486 Z" fill="#2f5f9e"/>
+  <rect x="276" y="482" width="34" height="10" rx="5" fill="#1f3f6e"/>
+  <!-- title -->
+  <rect x="24" y="486" width="352" height="92" rx="14" fill="#3a1f0c" opacity="0.72"/>
+  <text x="200" y="532" text-anchor="middle" font-family="'Sarabun','Tahoma',sans-serif" font-size="34" font-weight="700" fill="#fff3dd">ต้นส้มแสนรัก</text>
+  <text x="200" y="560" text-anchor="middle" font-family="'Sarabun','Tahoma',sans-serif" font-size="13" fill="#ffd9a0">โฮเซ่ เมาโร่ เดอ วาสคอนเซลลอส</text>
+</svg>

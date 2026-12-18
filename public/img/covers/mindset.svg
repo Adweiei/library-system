@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2fbf5"/>
+      <stop offset="0.6" stop-color="#c6ecd6"/>
+      <stop offset="1" stop-color="#7fcfa4"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#bg)"/>
+  <!-- floating leaves -->
+  <g fill="#2f9c6a" opacity="0.35">
+    <ellipse cx="62" cy="112" rx="34" ry="14" transform="rotate(-32 62 112)"/>
+    <ellipse cx="342" cy="150" rx="30" ry="12" transform="rotate(28 342 150)"/>
+    <ellipse cx="330" cy="330" rx="26" ry="10" transform="rotate(-20 330 330)"/>
+  </g>
+  <!-- rays -->
+  <g stroke="#e6b552" stroke-width="7" stroke-linecap="round" opacity="0.85">
+    <line x1="200" y1="76" x2="200" y2="44"/>
+    <line x1="130" y1="104" x2="108" y2="80"/>
+    <line x1="270" y1="104" x2="292" y2="80"/>
+    <line x1="98" y1="176" x2="66" y2="164"/>
+    <line x1="302" y1="176" x2="334" y2="164"/>
+  </g>
+  <!-- lightbulb -->
+  <circle cx="200" cy="190" r="86" fill="#fff6d8" stroke="#e0a72e" stroke-width="9"/>
+  <circle cx="200" cy="190" r="52" fill="#ffe08a" opacity="0.75"/>
+  <rect x="174" y="270" width="52" height="16" rx="6" fill="#b9811e"/>
+  <rect x="178" y="290" width="44" height="14" rx="6" fill="#96660f"/>
+  <rect x="184" y="308" width="32" height="12" rx="6" fill="#6f4a08"/>
+  <!-- gear inside bulb -->
+  <g transform="translate(200 190)" fill="#1f6f5c">
+    <circle r="22"/>
+    <g stroke="#1f6f5c" stroke-width="11" stroke-linecap="round">
+      <line x1="0" y1="-36" x2="0" y2="-26"/><line x1="0" y1="26" x2="0" y2="36"/>
+      <line x1="-36" y1="0" x2="-26" y2="0"/><line x1="26" y1="0" x2="36" y2="0"/>
+      <line x1="-25" y1="-25" x2="-18" y2="-18"/><line x1="18" y1="18" x2="25" y2="25"/>
+      <line x1="-25" y1="25" x2="-18" y2="18"/><line x1="18" y1="-18" x2="25" y2="-25"/>
+    </g>
+    <circle r="9" fill="#fff6d8"/>
+  </g>
+  <!-- plant growing from open book -->
+  <g transform="translate(200 452)">
+    <path d="M-92 0 Q-46 -28 0 0 Q46 -28 92 0 L80 30 Q40 12 0 30 Q-40 12 -80 30 Z" fill="#1f6f5c"/>
+    <path d="M0 2 L0 -64" stroke="#2f9c6a" stroke-width="7" stroke-linecap="round"/>
+    <path d="M0 -34 Q-46 -42 -50 -78 Q-8 -72 0 -34 Z" fill="#34b07b"/>
+    <path d="M0 -52 Q42 -62 48 -96 Q8 -88 0 -52 Z" fill="#2f9c6a"/>
+  </g>
+  <!-- title -->
+  <rect x="24" y="502" width="352" height="82" rx="14" fill="#124d3f" opacity="0.88"/>
+  <text x="200" y="542" text-anchor="middle" font-family="'Sarabun','Tahoma',sans-serif" font-size="33" font-weight="700" fill="#fff6d8">คิดเป็น ทำเป็น</text>
+  <text x="200" y="568" text-anchor="middle" font-family="'Sarabun','Tahoma',sans-serif" font-size="14" fill="#b7e4cf">ประสันต์ ใจยอดศิลป์</text>
+</svg>

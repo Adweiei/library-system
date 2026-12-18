@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff9ec"/>
+      <stop offset="1" stop-color="#f4e2c0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#bg)"/>
+  <!-- grid paper -->
+  <g stroke="#e3cfae" stroke-width="1.5" opacity="0.7">
+    <path d="M50 0 V600 M100 0 V600 M150 0 V600 M200 0 V600 M250 0 V600 M300 0 V600 M350 0 V600"/>
+    <path d="M0 50 H400 M0 100 H400 M0 150 H400 M0 200 H400 M0 250 H400 M0 300 H400 M0 350 H400 M0 400 H400 M0 450 H400 M0 500 H400 M0 550 H400"/>
+  </g>
+  <!-- graph curve -->
+  <path d="M36 340 Q120 120 200 250 T366 120" fill="none" stroke="#1f6f5c" stroke-width="7" stroke-linecap="round"/>
+  <!-- shapes -->
+  <circle cx="112" cy="140" r="46" fill="#2563eb" opacity="0.85"/>
+  <circle cx="112" cy="140" r="46" fill="none" stroke="#fff" stroke-width="3" opacity="0.5"/>
+  <rect x="244" y="226" width="84" height="84" rx="10" fill="#f08a24" transform="rotate(14 286 268)"/>
+  <polygon points="286,72 348,172 224,172" fill="#e6b552" stroke="#b9811e" stroke-width="4" stroke-linejoin="round"/>
+  <!-- pi / symbols -->
+  <text x="80" y="410" font-family="Georgia,serif" font-size="66" font-weight="700" fill="#1f6f5c">π</text>
+  <text x="196" y="416" font-family="Georgia,serif" font-size="60" font-weight="700" fill="#c0392b">∑</text>
+  <text x="290" y="412" font-family="Georgia,serif" font-size="60" font-weight="700" fill="#2563eb">√</text>
+  <!-- title -->
+  <rect x="24" y="482" width="352" height="96" rx="14" fill="#17335e"/>
+  <text x="200" y="524" text-anchor="middle" font-family="'Sarabun','Tahoma',sans-serif" font-size="31" font-weight="700" fill="#fff6d8">คณิตศาสตร์ ม.ปลาย</text>
+  <text x="200" y="554" text-anchor="middle" font-family="'Sarabun','Tahoma',sans-serif" font-size="14" fill="#ffd166">ณัฐพงษ์ สุขประเสริฐ</text>
+</svg>

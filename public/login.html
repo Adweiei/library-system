@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>เข้าสู่ระบบ | ระบบยืม-คืนหนังสือ</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="auth-page">
+    <div class="auth-wrap">
+      <div class="auth-visual">
+        <span class="visual-badge">📚 ระบบยืม-คืนหนังสือห้องสมุด</span>
+        <h2>เปิดประตูสู่โลกของหนังสือ</h2>
+        <p>ค้นหาและยืมหนังสือจากชั้นได้ง่าย ๆ จัดหมวดหมู่ตามระบบทศนิยมดิวอี้ (DDC) พร้อมเลขเรียกหนังสือและกำหนดวันคืนที่ชัดเจน</p>
+        <div class="visual-features">
+          <span>🔢 หมวดหมู่ DDC</span>
+          <span>🔄 ยืม-คืนออนไลน์</span>
+          <span>⏰ แจ้งกำหนดคืน</span>
+          <span>👥 จัดการสมาชิก</span>
+        </div>
+      </div>
+
+      <div class="auth-card">
+        <h1>📚 ระบบยืม-คืนหนังสือ</h1>
+        <p class="sub" id="formSubtitle">เข้าสู่ระบบเพื่อใช้งานห้องสมุด</p>
+
+        <form id="loginForm">
+          <div class="field">
+            <label for="loginEmail">อีเมล</label>
+            <input id="loginEmail" type="email" autocomplete="username" placeholder="you@example.com" required />
+          </div>
+          <div class="field">
+            <label for="loginPassword">รหัสผ่าน</label>
+            <input id="loginPassword" type="password" autocomplete="current-password" placeholder="••••••••" required />
+          </div>
+          <div class="field" id="loginCaptchaField" style="display: none">
+            <label for="loginCaptcha">รหัสยืนยัน (ตัวอักษรและตัวเลขในรูป)</label>
+            <div class="captcha-row">
+              <img id="loginCaptchaImg" class="captcha-img" alt="รหัสยืนยัน" width="168" height="54" />
+              <button type="button" id="loginCaptchaRefresh" class="ghost small" title="ขอรหัสใหม่">↻ เปลี่ยนรหัส</button>
+            </div>
+            <input id="loginCaptcha" type="text" autocomplete="off" maxlength="5" placeholder="พิมพ์รหัสที่เห็นในรูป" />
+          </div>
+          <button type="submit">เข้าสู่ระบบ</button>
+        </form>
+
+        <form id="registerForm" style="display: none">
+          <div class="field">
+            <label for="regName">ชื่อ-นามสกุล</label>
+            <input id="regName" type="text" placeholder="สมชาย ใจดี" required />
+          </div>
+          <div class="field">
+            <label for="regEmail">อีเมล</label>
+            <input id="regEmail" type="email" autocomplete="username" placeholder="you@example.com" required />
+          </div>
+          <div class="field">
+            <label for="regPassword">รหัสผ่าน (อย่างน้อย 8 ตัวอักษร มีตัวอักษรและตัวเลข)</label>
+            <input id="regPassword" type="password" autocomplete="new-password" placeholder="••••••••" required />
+          </div>
+          <div class="field">
+            <label for="regCaptcha">รหัสยืนยัน (ตัวอักษรและตัวเลขในรูป)</label>
+            <div class="captcha-row">
+              <img id="captchaImg" class="captcha-img" alt="รหัสยืนยัน" width="168" height="54" />
+              <button type="button" id="captchaRefresh" class="ghost small" title="ขอรหัสใหม่">↻ เปลี่ยนรหัส</button>
+            </div>
+            <input id="regCaptcha" type="text" autocomplete="off" maxlength="5" placeholder="พิมพ์รหัสที่เห็นในรูป" required />
+          </div>
+          <button type="submit">สมัครสมาชิก</button>
+        </form>
+
+        <p class="form-error" id="authError"></p>
+
+        <p class="switch" id="switchText">
+          ยังไม่มีบัญชี? <a id="toggleToRegister">สมัครสมาชิก</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/login.js"></script>
+</body>
+</html>

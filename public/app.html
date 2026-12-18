@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ระบบยืม-คืนหนังสือห้องสมุด</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <img class="brand-img" src="/img/library-hero.jpg" alt="ห้องสมุด" />
+        <div>
+          <div class="brand-title">ห้องสมุด</div>
+          <div class="brand-sub">ระบบยืม-คืนหนังสือ</div>
+        </div>
+      </div>
+      <button class="nav-btn" data-view="dashboard">📊 แดชบอร์ด</button>
+      <button class="nav-btn" data-view="books">📖 หนังสือ</button>
+      <button class="nav-btn" data-view="ddc">🔢 หมวดดิวอี้ (DDC)</button>
+      <button class="nav-btn" data-view="loans">🔄 การยืม-คืน</button>
+      <button class="nav-btn" data-view="users" id="navUsers" style="display: none">👥 ผู้ใช้</button>
+      <button class="nav-btn" data-view="security" id="navSecurity" style="display: none">🛡️ ความปลอดภัย</button>
+      <div class="spacer"></div>
+      <button class="nav-btn logout" id="logoutBtn">🚪 ออกจากระบบ</button>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <h2 id="pageTitle">แดชบอร์ด</h2>
+        <div class="user-chip">
+          <div class="avatar" id="userAvatar">?</div>
+          <div>
+            <div class="name" id="userName">-</div>
+            <div class="role" id="userRole">-</div>
+          </div>
+        </div>
+      </header>
+      <main class="content" id="content"></main>
+    </div>
+  </div>
+
+  <div id="modalRoot"></div>
+  <script src="/js/app.js"></script>
+</body>
+</html>
